@@ -34,7 +34,7 @@ education:
   courses:   
     - course: MSc in Informatics, Germany
       institution: Technical University of Munich(TUM)
-      year: now
+      year: 2026
     - course: BSc in Computer Engineering, Turkey
       institution: Middle East Technical University (METU)
       year: 2023
@@ -62,7 +62,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Student Assistants
+  - Alumni
 
 ---
 

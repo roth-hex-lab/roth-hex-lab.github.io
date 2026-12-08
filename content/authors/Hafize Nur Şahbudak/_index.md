@@ -34,7 +34,7 @@ education:
   courses:   
     - course: MSc in Informatics, Germany
       institution: Technical University of Munich(TUM)
-      year: now
+      year: 2026
     - course: BSc in Computer Engineering, Turkey
       institution: Middle East Technical University(METU)
       year: 2019 - 2022
