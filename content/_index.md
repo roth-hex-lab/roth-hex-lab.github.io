@@ -13,7 +13,7 @@ sections:
         HEX Lab
       subtitle: |
         About Us
-        {{< figure src="team.jpg" caption="" >}}
+        {{< figure src="team2.jpg" caption="" >}}
         {{< figure src="Logo5.png" caption="" >}}
       text: |
         ### <i>Imagineering novel languages for the communication between human(s) and machine(s)</i>
